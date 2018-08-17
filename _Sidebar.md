@@ -1,0 +1,16 @@
+## Getting Started
+* [鲸服务](https://www.jfuwu.com/)
+* [API Reference](https://github.com/GoEBuy/GoEBuy/API)
+
+## Migration Guide
+<!-- [2.0 Migration Guide](https://github.com/GoEBuy/GoEBuy/wiki/Kingfisher-2.0-Migration-Guide) -->
+
+## Communication
+* [FAQ](https://github.com/GoEBuy/GoEBuy/wiki/FAQ)
+* [Ask a question](https://github.com/GoEBuy/GoEBuy/search?q=kingfisher)
+* [Submit an issue](https://github.com/GoEBuy/GoEBuy/issues/new)
+* [Open a pull request](https://github.com/GoEBuy/GoEBuy/compare)
+
+
+## Information
+* [Change Log](https://github.com/GoEBuy/GoEBuy/blob/master/CHANGELOG.md)
