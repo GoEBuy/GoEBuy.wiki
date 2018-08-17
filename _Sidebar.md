@@ -5,6 +5,9 @@
 ## Migration Guide
 <!-- [2.0 Migration Guide](https://github.com/GoEBuy/GoEBuy/wiki/Kingfisher-2.0-Migration-Guide) -->
 
+## Technology
+* [技术分享](https://github.com/GoEBuy/GoEBuy/share)
+
 ## Communication
 * [FAQ](https://github.com/GoEBuy/GoEBuy/wiki/FAQ)
 * [Ask a question](https://github.com/GoEBuy/GoEBuy/search?q=kingfisher)
