@@ -1,12 +1,12 @@
 ## Getting Started
 * [鲸服务](https://www.jfuwu.com/)
-* [API Reference](https://github.com/GoEBuy/GoEBuy/API)
+* [API Reference](https://github.com/GoEBuy/GoEBuy/wiki/API)
 
 ## Migration Guide
 <!-- [2.0 Migration Guide](https://github.com/GoEBuy/GoEBuy/wiki/Kingfisher-2.0-Migration-Guide) -->
 
 ## Technology
-* [技术分享](https://github.com/GoEBuy/GoEBuy/share)
+* [技术分享](https://github.com/GoEBuy/GoEBuy/wiki/share)
 
 ## Communication
 * [FAQ](https://github.com/GoEBuy/GoEBuy/wiki/FAQ)
