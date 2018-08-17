@@ -2,6 +2,10 @@
 * [鲸服务](https://www.jfuwu.com/)
 * [API Reference](https://github.com/GoEBuy/GoEBuy/wiki/API)
 
+## 项目进度
+* [TODO](https://github.com/GoEBuy/GoEBuy/wiki/TODO)
+* [项目进度](https://github.com/GoEBuy/GoEBuy/wiki/project)
+
 ## Migration Guide
 <!-- [2.0 Migration Guide](https://github.com/GoEBuy/GoEBuy/wiki/Kingfisher-2.0-Migration-Guide) -->
 
