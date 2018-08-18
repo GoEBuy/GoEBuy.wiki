@@ -2,8 +2,10 @@
 * [鲸服务](https://www.jfuwu.com/)
 * [API Reference](https://github.com/GoEBuy/GoEBuy/wiki/API)
 
+***
+
 ## 项目进度
-* [看板地址]()
+<!-- * [看板地址]() -->
 * [TODO](https://github.com/GoEBuy/GoEBuy/wiki/TODO)
 * [项目进度](https://github.com/GoEBuy/GoEBuy/wiki/project)
 
